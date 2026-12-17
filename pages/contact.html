@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me | Lorenz Ormichigos</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="map.css">
+</head>
+
+<body class="contact-bg">
+
+    <!-- Navigation -->
+    <div class="page-hero">
+        <nav>
+            <a href="../index.html" class="logo" aria-label="Lorenz Ormichigos home">LO</a>
+            <div class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html" class="active">Contact</a>
+            </div>
+        </nav>
+    </div>
+
+    <main>
+        <!-- Page Banner -->
+        <div class="page-banner">
+            <h1>Contact Me</h1>
+            <p>Reach out anytime for collaborations, feedback, or project inquiries.</p>
+        </div>
+
+        <!-- Contact Links -->
+        <section>
+            <h2>Get In Touch</h2>
+            <p class="subtext">Reach me by phone or email, or find me on GitHub.</p>
+
+            <div class="contact-links">
+                <a class="contact-btn" href="tel:+639362488744">Phone: 09362488744</a>
+                <a class="contact-btn" href="mailto:lorenzormichigos1@gmail.com">Email: lorenzormichigos1@gmail.com</a>
+                <a class="contact-btn" href="https://github.com/Lorenz145" target="_blank"
+                    rel="noopener noreferrer">GitHub: Lorenz145</a>
+            </div>
+        </section>
+
+        <!-- Location & Map -->
+        <section>
+            <h2>Location &amp; Status</h2>
+            <ul class="clean-list">
+                <li><strong>Location:</strong> Camp Phillips, Manolo Fortich, Bukidnon, Philippines</li>
+                <li><strong>Academic Year:</strong> 2nd Year BSIT Student (2026)</li>
+                <li><strong>Availability:</strong> Open to student collaborations, web design practice, and software
+                    projects</li>
+            </ul>
+
+            <div class="map-widget">
+                <h3>Nearby Places Around Camp Phillips</h3>
+                <p class="map-subtitle">Search by name, choose from the dropdown, or click any colored pin on the map.</p>
+
+                <div class="map-legend" aria-label="Filter map by category">
+                    <button class="map-legend-button" type="button" data-category="home" aria-pressed="true">
+                        <span class="map-legend-dot category-home" aria-hidden="true"></span>My Home
+                    </button>
+                    <button class="map-legend-button" type="button" data-category="school" aria-pressed="true">
+                        <span class="map-legend-dot category-school" aria-hidden="true"></span>School
+                    </button>
+                    <button class="map-legend-button" type="button" data-category="food" aria-pressed="true">
+                        <span class="map-legend-dot category-food" aria-hidden="true"></span>Food &amp; Dining
+                    </button>
+                    <button class="map-legend-button" type="button" data-category="church" aria-pressed="true">
+                        <span class="map-legend-dot category-church" aria-hidden="true"></span>Church
+                    </button>
+                    <button class="map-legend-button" type="button" data-category="store" aria-pressed="true">
+                        <span class="map-legend-dot category-store" aria-hidden="true"></span>Stores
+                    </button>
+                    <button class="map-legend-button" type="button" data-category="venue" aria-pressed="true">
+                        <span class="map-legend-dot category-venue" aria-hidden="true"></span>Venues &amp; Arena
+                    </button>
+                    <button class="map-legend-button" type="button" data-category="police" aria-pressed="true">
+                        <span class="map-legend-dot category-police" aria-hidden="true"></span>Police Station
+                    </button>
+                    <button class="map-legend-button" type="button" data-category="fire" aria-pressed="true">
+                        <span class="map-legend-dot category-fire" aria-hidden="true"></span>Fire Station
+                    </button>
+                </div>
+
+                <div class="map-search-row">
+                    <label class="sr-only" for="locationSearch">Search pinned locations</label>
+                    <input type="search" id="locationSearch" placeholder="Search pinned locations..."
+                        aria-label="Search pinned locations" autocomplete="off">
+                    <button id="clearMapFilters" type="button">Clear</button>
+                </div>
+
+                <div class="map-dropdown-wrap">
+                    <label for="locationDropdown">Select a pinned location:</label>
+                    <select id="locationDropdown">
+                        <option value="">Show all locations</option>
+                    </select>
+                </div>
+
+                <p id="locationStatus" class="map-status" role="status" aria-live="polite"></p>
+                <div id="mymap" class="leaflet-map" role="application" aria-label="Map of Camp Phillips locations"></div>
+            </div>
+        </section>
+    </main>
+
+    <button id="backToTop" title="Back to top">&uarr;</button>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Lorenz Ormichigos &bull; BSIT Portfolio &bull; Background: <a
+                href="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&amp;fit=crop&amp;w=1920&amp;q=85"
+                target="_blank" rel="noopener noreferrer">Unsplash photo</a></p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="map.js"></script>
+    <script src="../script.js"></script>
+
+</body>
+
+</html>
